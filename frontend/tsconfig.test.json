@@ -5,7 +5,15 @@
         "types": [
             "node"
         ],
-        "noEmit": true
+        "noEmit": true,
+        "paths": {
+            "@src/*": [
+                "./src/*"
+            ],
+            "@tests/*": [
+                "./tests/*"
+            ]
+        },
     },
     "references": [
         {

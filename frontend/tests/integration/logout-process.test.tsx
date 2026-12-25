@@ -8,8 +8,8 @@ import userEvent from "@testing-library/user-event";
 import { delay, http, HttpResponse } from "msw";
 import { setupServer } from "msw/node";
 import { MemoryRouter, Route, Routes } from "react-router";
-import { TEST_ORIGIN } from "tests/config/constants/common";
-import { renderWithReduxProviders } from "tests/config/utils/render-with-redux-provider";
+import { TEST_ORIGIN } from "@tests/config/constants/common";
+import { renderWithReduxProviders } from "@tests/config/utils/render-with-redux-provider";
 import {
     afterAll,
     afterEach,
