@@ -29,12 +29,12 @@ const PROD_TIMINGS: AppTimingsT = {
         pingInterval: 25e3,
     },
     MONGO_DB_SERVER: {
-        serverTimeout: 60e3
+        serverTimeout: 10e3
     },
     REDIS_DB_SERVER: {
-        checkDelay: 5e3,
-        maxWaitTimeout: 60e3,
-        maxRetry: 5,
+        checkDelay: 1e3,
+        maxWaitTimeout: 10e3,
+        maxRetry: 1,
     }
 };
 const DEV_TIMINGS: AppTimingsT = {
