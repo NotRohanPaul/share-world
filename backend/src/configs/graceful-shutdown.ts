@@ -36,10 +36,10 @@ const shutdownServer = (server: Server): void => {
     if (isShuttingDown === true) return;
     isShuttingDown = true;
 
-    appLogger.info("Shutting down server...");
+    appLogger.info("Shutting down Node server...");
 
     server.on("close", () => {
-        appLogger.info("Server has closed");
+        appLogger.info("Node Server has closed");
     });
     server.close(() => {
         void (async (): Promise<void> => {

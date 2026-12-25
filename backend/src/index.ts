@@ -5,12 +5,12 @@ import { app } from "./configs/express-app";
 import { gracefulShutdown } from "./configs/graceful-shutdown";
 import { waitForAllRedisReady } from "./configs/redis-client";
 import { HOST, IS_SECURE_ENV, NODE_ENV, PORT } from "./constants/env";
-import { APP_TIMEOUTS } from "./constants/timeouts";
+import { APP_TIMINGS } from "./constants/app-timings";
 import { initializeSocket } from "./sockets/socket-app";
 
 const server = http.createServer(app as RequestListener);
-server.keepAliveTimeout = APP_TIMEOUTS.keepAliveTimeout;
-server.headersTimeout = APP_TIMEOUTS.headersTimeout;
+server.keepAliveTimeout = APP_TIMINGS.NODE_SERVER.keepAliveTimeout;
+server.headersTimeout = APP_TIMINGS.NODE_SERVER.headersTimeout;
 server.on("error", (err) => {
     appLogger.error(err, "Server error: \n");
     process.exit(1);

@@ -25,7 +25,6 @@ export const loginController: RequestHandler = async (req, res) => {
             return void res.sendStatus(HTTP_STATUS_CODES.BAD_REQUEST);
         }
 
-
         const payload = {
             userId: userDoc._id.toHexString(),
             email: userDoc.email
