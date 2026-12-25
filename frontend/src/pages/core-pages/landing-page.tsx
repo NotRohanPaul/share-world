@@ -13,11 +13,12 @@ import { Link } from "react-router";
 const introLine = "Share Files directly using Peer to Peer tech without sending it to the server.";
 
 const features = [
-    "No file size limit",
-    "No RAM limit (WIP)",
-    "Resume support (WIP)",
+    // "No file size limit",
+    // "No RAM limit (WIP)",
+    // "Resume support (WIP)",
     "Share via ID",
-    "Share to Friend (WIP)",
+    "Login as guest"
+    // "Share to Friend (WIP)",
 ];
 
 export const LandingPage = () => {

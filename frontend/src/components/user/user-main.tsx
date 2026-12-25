@@ -22,15 +22,15 @@ export const UserMain = () => {
                                 Share via ID
                             </p>
                         </BoxButton>
-                        <BoxButton
+                        {/* <BoxButton
                             onClick={() => void navigate(appRoutes["to-friend"].absolute)}
 
                         >
                             <AppIcons.Users className="w-[3.5rem] h-full max-xs:w-[3rem]" />
                             <p>Share to Friend</p>
-                        </BoxButton>
+                        </BoxButton> */}
                     </div>
-                    <div>
+                    {/* <div>
                         <BoxButton
                             className="flex-row gap-2"
                             onClick={() => void navigate(appRoutes.friends.absolute)}
@@ -38,7 +38,7 @@ export const UserMain = () => {
                             <AppIcons.AddUsers className="w-[2.5rem] h-full max-xs:w-[1.5rem]" />
                             <p>View Friends</p>
                         </BoxButton>
-                    </div>
+                    </div> */}
                 </section>
             }
         </main >

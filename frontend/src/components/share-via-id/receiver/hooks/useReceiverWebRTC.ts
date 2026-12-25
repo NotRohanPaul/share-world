@@ -11,7 +11,9 @@ export function useReceiverWebRTC(peerId: string | null) {
         if (peerId === null || pcRef.current !== null) return;
 
         const pc = new RTCPeerConnection({
-            iceServers: [{ urls: "stun:stun.l.google.com:19302" }],
+            iceServers: [
+                { urls: "stun:stun.l.google.com:19302" },
+            ],
         });
         pcRef.current = pc;
         pc.onsignalingstatechange = () => console.log("Signaling state:", pc.signalingState);
