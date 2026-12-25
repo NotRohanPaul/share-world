@@ -1,7 +1,7 @@
 import { listBlockedUsersController } from "@src/controllers/friend-controllers/list";
 import { UsersModel } from "@src/models/core-models";
 import express from "express";
-import { setupMongoReplicaServer } from "tests/configs/helpers/common";
+import { setupMongoReplicaServer } from "@tests/configs/helpers/common";
 import {
     afterEach,
     describe,

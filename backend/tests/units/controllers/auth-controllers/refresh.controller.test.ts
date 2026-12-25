@@ -4,7 +4,7 @@ import { refreshController } from "@src/controllers/auth-controllers/refresh.con
 import jwt from "jsonwebtoken";
 import { JWT_SECRET } from "@src/constants/env";
 import { COMMON_COOKIE_OPTIONS } from "@src/constants/common";
-import { setupMongoReplicaServer } from "tests/configs/helpers/common";
+import { setupMongoReplicaServer } from "@tests/configs/helpers/common";
 import { BlockedRefreshTokensModel } from "@src/models/non-core-models";
 
 describe("tests for refresh controller", () => {

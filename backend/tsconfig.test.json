@@ -1,18 +1,47 @@
 {
-    "extends": "./tsconfig.app.json",
-    "compilerOptions": {
-        "tsBuildInfoFile": "./.cache/ts/tsconfig.test.tsbuildinfo",
-        "types": [
-            "node"
-        ],
-        "noEmit": true
-    },
-    "references": [
-        {
-            "path": "./tsconfig.app.json"
-        } 
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./.cache/ts/tsconfig.test.tsbuildinfo",
+    "types": [
+      "node",
     ],
-    "include": [
-        "tests"
-    ]
+    "noEmit": true,
+    "paths": {
+      "@src/*": [
+        "./src/*"
+      ],
+      "@controllers/*": [
+        "./src/controllers/*"
+      ],
+      "@constants/*": [
+        "./src/constants/*"
+      ],
+      "@middlewares/*": [
+        "./src/middlewares/*"
+      ],
+      "@models/*": [
+        "./src/models/*"
+      ],
+      "@schemas/*": [
+        "./src/schemas/*"
+      ],
+      "@utils/*": [
+        "./src/utils/*"
+      ],
+      "@routes/*": [
+        "./src/routes/*"
+      ],
+      "@tests/*": [
+        "./tests/*"
+      ],
+    },
+  },
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    }
+  ],
+  "include": [
+    "tests"
+  ]
 }

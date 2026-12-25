@@ -4,7 +4,7 @@ import { createPasswordHash } from "@utils/bcrypt-utils";
 import express from "express";
 import { MongoMemoryServer } from "mongodb-memory-server";
 import mongoose from "mongoose";
-import { MongodbMemoryOptions } from "tests/configs/helpers/common";
+import { MongodbMemoryOptions } from "@tests/configs/helpers/common";
 import {
     afterAll,
     afterEach,

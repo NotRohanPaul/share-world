@@ -2,7 +2,7 @@ import { listSentRequestsController } from "@src/controllers/friend-controllers/
 import { FriendRequestsModel } from "@src/models/non-core-models";
 import { UsersModel } from "@src/models/core-models";
 import express from "express";
-import { setupMongoReplicaServer } from "tests/configs/helpers/common";
+import { setupMongoReplicaServer } from "@tests/configs/helpers/common";
 import {
     afterEach,
     describe,

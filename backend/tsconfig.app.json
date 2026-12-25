@@ -4,6 +4,7 @@
     "tsBuildInfoFile": "./.cache/ts/tsconfig.app.tsbuildinfo",
     "target": "ES2022",
     "module": "ES2022",
+    "moduleResolution": "bundler",
     "lib": [
       "ES2022"
     ],
@@ -14,32 +15,30 @@
     "noEmit": false,
     "emitDeclarationOnly": true,
     "allowImportingTsExtensions": false,
-    "moduleResolution": "node",
-    "baseUrl": ".",
     "paths": {
       "@src/*": [
-        "src/*"
+        "./src/*"
       ],
       "@controllers/*": [
-        "src/controllers/*"
+        "./src/controllers/*"
       ],
       "@constants/*": [
-        "src/constants/*"
+        "./src/constants/*"
       ],
       "@middlewares/*": [
-        "src/middlewares/*"
+        "./src/middlewares/*"
       ],
       "@models/*": [
-        "src/models/*"
+        "./src/models/*"
       ],
       "@schemas/*": [
-        "src/schemas/*"
+        "./src/schemas/*"
       ],
       "@utils/*": [
-        "src/utils/*"
+        "./src/utils/*"
       ],
       "@routes/*": [
-        "src/routes/*"
+        "./src/routes/*"
       ],
     },
     "strict": true,
@@ -54,7 +53,6 @@
     "noImplicitAny": true,
     "noImplicitReturns": true,
     "strictFunctionTypes": true,
-    "esModuleInterop": true,
     "skipLibCheck": true,
   },
   "include": [

@@ -10,7 +10,7 @@ import gzipPlugin from "rollup-plugin-gzip";
 import pkg from "./package.json" with { type: "json" };
 
 const { version } = pkg;
-const outDirName = "dist";
+const outDirName = "dist/bundle";
 
 const metaGeneratorPlugin = {
     name: "meta-generator",
@@ -41,7 +41,7 @@ export default {
             preferBuiltins: false
         }),
         commonjs(),
-        typescript({ tsconfig: "tsconfig.build.json" }),
+        typescript({ tsconfig: "tsconfig.build.json", outDir: outDirName, }),
         terser({
             format: {
                 comments: false,

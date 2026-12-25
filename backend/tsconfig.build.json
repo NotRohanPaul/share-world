@@ -4,7 +4,7 @@
     "composite": false,
     "noEmit": false,
     "emitDeclarationOnly": false,
-    "outDir": "./dist",
+    "outDir": "./dist/ts",
   },
   "tsc-alias": {
     "verbose": true,

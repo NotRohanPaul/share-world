@@ -1,5 +1,5 @@
 import { UsersModel } from "@src/models/core-models";
-import { setupMongoReplicaServer } from "tests/configs/helpers/common";
+import { setupMongoReplicaServer } from "@tests/configs/helpers/common";
 import { afterEach, describe, expect, it } from "vitest";
 import { createUsers, provideMockRequestHandlerArguments } from "../helpers/common";
 import { unfriendController } from "@src/controllers/friend-controllers/actions";

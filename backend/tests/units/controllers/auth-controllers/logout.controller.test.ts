@@ -2,7 +2,7 @@ import { COMMON_COOKIE_OPTIONS } from "@src/constants/common";
 import { logoutController } from "@src/controllers/auth-controllers";
 import { BlockedRefreshTokensModel } from "@src/models/non-core-models";
 import express from "express";
-import { setupMongoReplicaServer } from "tests/configs/helpers/common";
+import { setupMongoReplicaServer } from "@tests/configs/helpers/common";
 import { afterAll, describe, expect, it, vi } from "vitest";
 import jwt from "jsonwebtoken";
 import { JWT_SECRET } from "@src/constants/env";

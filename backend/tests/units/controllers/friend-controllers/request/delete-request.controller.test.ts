@@ -1,7 +1,7 @@
 import { deleteRequestController } from "@src/controllers/friend-controllers/request";
 import { FriendRequestsModel } from "@src/models/non-core-models";
 import { UsersModel } from "@src/models/core-models";
-import { setupMongoReplicaServer } from "tests/configs/helpers/common";
+import { setupMongoReplicaServer } from "@tests/configs/helpers/common";
 import { afterEach, describe, expect, it } from "vitest";
 import {
     createUsers,
